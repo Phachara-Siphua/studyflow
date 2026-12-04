@@ -1,6 +1,7 @@
 # StudyFlow
 
-Assignment & Lab Tracker with Dashboard !!
+Assignment & Lab Tracker with main !!
+Assignment & Lab Tracker ... 123
 
 ## Description
 
